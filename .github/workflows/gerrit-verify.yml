@@ -153,7 +153,7 @@ jobs:
       - start-verify
       - verify-checkstyle
     if: ${{ needs.verify-checkstyle.result == 'success' }}
-    uses: fdio/vpp/.github/workflows/vpp-verify-arm-drivers.yml@eb4497824eab8f892014948c7553a1b6777735f5
+    uses: fdio/vpp/.github/workflows/vpp-verify-arm-drivers.yml@a4f4cf59e3e6a7024a6814b5a6fd3beb6d30010b
     with:
       FDIO_NAMESPACE: ${{ inputs.FDIO_NAMESPACE }}
       GERRIT_BRANCH: ${{ inputs.GERRIT_BRANCH }}
